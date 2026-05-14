@@ -24,15 +24,16 @@ Each input video produces an annotated MP4 plus a CSV like:
 
 - Python 3.10+
 - A GPU is strongly recommended (the project uses `yolov8x.pt`, the largest YOLOv8 variant)
-- ffmpeg available on the system (for video I/O)
 
-Python dependencies are listed in `requirements.txt`.
+Python dependencies are listed in `requirements.txt`. Video I/O is handled
+by OpenCV (which bundles its own ffmpeg), so no system-wide ffmpeg install
+is required.
 
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/nnursize/yolov8-traffic-analysis.git
+cd yolov8-traffic-analysis
 pip install -r requirements.txt
 ```
 
@@ -43,7 +44,8 @@ the `ultralytics` package on first run.
 
 1. Drop your input videos in `./input_videos/` (create the folder if it
    doesn't exist).
-2. Open `traffic_analysis.ipynb` and run all cells, **or** run it headless:
+2. Open `traffic_analysis.ipynb` and run all cells, **or** run it headless
+   (requires `pip install jupyter`):
 
    ```bash
    jupyter nbconvert --to notebook --execute traffic_analysis.ipynb \
