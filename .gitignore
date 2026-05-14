@@ -1,0 +1,28 @@
+# Inputs/outputs
+input_videos/
+output_videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.ts
+*.csv
+
+# Model weights (auto-downloaded)
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
