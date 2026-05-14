@@ -165,9 +165,6 @@ one model instance per process.
   congestion or large occluders (overpasses, trucks blocking smaller
   vehicles) will degrade tracking.
 
-## License
-
-Add your preferred license here (MIT, Apache-2.0, GPL-3.0, …).
 
 ## Acknowledgments
 
